@@ -1,0 +1,26 @@
+body{
+    font-size: large;
+    color: white;
+    background-color: black;
+}
+.steve{
+    text-align: center;
+    padding: 5px;
+    line-height: 10px;
+}
+.tribute{
+    display: grid;
+    grid-template-columns: 50rem 10000rem;
+    font-size: 300%;
+    margin: 50px;
+    background-color: white;
+    color: black;
+    align-items: center;
+}
+.bio{
+    margin : 0 15em;
+    border-bottom: 2px solid white;
+}
+.bio p{
+    line-height: 25px;
+}
